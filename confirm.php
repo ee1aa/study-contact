@@ -9,21 +9,21 @@
 // =======
 $cost = 0;
 if ($course == "〇〇") {
-    $cost = $member;
-    $course_name = "";
-    $image = "〇〇.jpg";
+  $cost = $member;
+  $course_name = "";
+  $image = "〇〇.jpg";
 } else if ($course == "〇〇") {
-    $cost = $member;
-    $course_name = "";
-    $image = "〇〇.jpg";
+  $cost = $member;
+  $course_name = "";
+  $image = "〇〇.jpg";
 } else if ($course == "〇〇") {
-    $cost = $member;
-    $course_name = "";
-    $image = "〇〇.jpg";
+  $cost = $member;
+  $course_name = "";
+  $image = "〇〇.jpg";
 } else {
-    $cost = $member;
-    $course_name = "〇〇";
-    $image = "〇〇.jpg";
+  $cost = $member;
+  $course_name = "〇〇";
+  $image = "〇〇.jpg";
 }
 ?>
 <!DOCTYPE html>
@@ -31,6 +31,7 @@ if ($course == "〇〇") {
 
 <head>
   <meta charset="utf-8">
+  <title>未完成</title>
   <link rel="stylesheet" href="css/style.css">
   <link href="https://fonts.googleapis.com/css?family=Noto+Serif+JP&display=swap" rel="stylesheet">
 </head>
@@ -69,7 +70,7 @@ if ($course == "〇〇") {
         </ul>
         <figure class="image">
           <!-- ➂選んだコース画像を表示できるようにしよう -->
-          <img src="<?php echo "images/" .〇〇; ?>">
+          <img src="<?php echo "images/" . 〇〇; ?>">
         </figure>
       </div>
 

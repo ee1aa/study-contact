@@ -7,6 +7,7 @@
 
 <head>
   <meta charset="utf-8">
+  <title>未完成</title>
   <link rel="stylesheet" href="css/style.css">
   <link href="https://fonts.googleapis.com/css?family=Noto+Serif+JP&display=swap" rel="stylesheet">
 </head>
@@ -38,7 +39,7 @@
         <ul>
           <li>
             <span class="blue">ご予約者名</span><br>
-            <?php echo ""."" ;?> 様
+            <?php echo "" . ""; ?> 様
           </li>
           <li>
             <span class="blue">ご連絡可能な電話番号</span><br>
@@ -54,7 +55,7 @@
           </li>
         </ul>
         <figure class="image">
-          <img src="<?php echo "images/".$image; ?>">
+          <img src="<?php echo "images/" . $image; ?>">
         </figure>
       </div>
       <div class="top">
@@ -66,4 +67,5 @@
     </footer>
   </div>
 </body>
+
 </html>
